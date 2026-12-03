@@ -2,7 +2,7 @@ import os
 import requests
 from playwright.sync_api import sync_playwright
 
-URL = "https://www.amazon.com.tr/Reflex-Plus-Kokusuz-Tofu-Litre/dp/B0GZVFG6DK"
+URL = "https://www.amazon.com.tr/Reflex-Bebek-Pudras%C4%B1-Kokulu-Litre/dp/B0GZVPJGSY?refinements=p_89%3AReflex&s=pet-supplies"
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
