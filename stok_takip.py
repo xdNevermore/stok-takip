@@ -29,7 +29,7 @@ def stok_kontrol():
             if sepete_ekle.is_visible():
                 fiyat_el = page.locator(".a-price .a-offscreen").first
                 fiyat = fiyat_el.inner_text() if fiyat_el.is_visible() else "Fiyat okunamadı"
-                mesaj = f"Stok Geldi!\nReflex Plus Kokusuz Tofu Kedi Kumu\nFiyat: {fiyat}\n{URL}"
+                mesaj = f"Stok Geldi!\nNaturalitter Bio Plant Cat Litter Tofu Kokusuz Pelet Kedi Kumu 6 x 2,5 Kg\nFiyat: {fiyat}\n{URL}"
                 telegram_bildirim_gonder(mesaj)
                 print("Ürün stokta, bildirim gönderildi.")
             else:
