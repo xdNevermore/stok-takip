@@ -2,7 +2,7 @@ import os
 import requests
 from playwright.sync_api import sync_playwright
 
-URL = "https://www.amazon.com.tr/dp/B0GZVFG6DK?ref=ppx_yo2ov_dt_b_fed_asin_title"
+URL = "https://www.trendyol.com/naturalitter/bio-plant-cat-litter-tofu-kokusuz-pelet-kedi-kumu-6-x-2-5-kg-p-1260664793"
 TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 
